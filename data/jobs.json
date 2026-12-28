@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T12:11:54.155622+00:00",
+  "generated_at": "2026-12-28T14:55:11.470607+00:00",
   "sponsors_used": 120698,
-  "jobs_scraped": 522,
-  "jobs_matched": 400,
-  "jobs_ranked": 240,
+  "jobs_scraped": 524,
+  "jobs_matched": 388,
+  "jobs_ranked": 242,
   "jobs": [
     {
       "title": "Junior Data Scientist",
@@ -21,19 +21,19 @@
       "description_excerpt": "Salary: \u00a3? - ? per year Requirements: Intermediate SQL, Python, and scikit-learn skills, plus basic PySpark coding skills and a good understanding of standard coding practices. Database experience. Code optimisation and standard software development skills, such as writing tests. Knowledge of the full machine learning lifecycle; deployment experience is beneficial. Ability to reframe ambiguous bus"
     },
     {
-      "title": "Applied AI Engineer, Plugins",
-      "company_listed": "OpenAI",
-      "company_sponsor": "OpenAI UK Ltd",
-      "match_score": 100,
+      "title": "ML/AI Engineer",
+      "company_listed": "Lloyds Banking Group",
+      "company_sponsor": "Lloyds Bank plc",
+      "match_score": 88,
       "fit_score": 15,
-      "location": "London, UK",
-      "salary_min": 70929.27,
-      "salary_max": 70929.27,
-      "contract_type": null,
-      "posted_at": "2026-12-20T10:10:57Z",
-      "url": "https://www.adzuna.co.uk/jobs/details/6012166411?utm_medium=api&utm_source=8d80829b",
+      "location": "Manchester, Greater Manchester",
+      "salary_min": 74160,
+      "salary_max": 82400,
+      "contract_type": "permanent",
+      "posted_at": "2026-12-27T15:13:26Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/6022839109?utm_medium=api&utm_source=8d80829b",
       "query_origin": "ai engineer",
-      "description_excerpt": "About the Team The Ecosystem Applied AI Engineering team supports strategic partners as they build high-quality technical integrations into ChatGPT and Codex. Our goal is to create products users depend on, drive adoption and retention, and build an ecosystem where partners win when OpenAI wins. This will be our first hire in the London office. About the Role We are looking for an Applied AI Engin"
+      "description_excerpt": "A hands-on engineer who can turn AI ideas into secure, scalable applications that make a difference. What you will do Design and develop machine learning solutions using Python and PyTorch. Build LLM-powered applications and RAG pipelines using LangChain. Deploy AI applications using cloud platforms like Google Cloud Platform. Work with engineers and data scientists to solve technical challenges. "
     },
     {
       "title": "ML Engineer",
@@ -64,21 +64,6 @@
       "url": "https://www.adzuna.co.uk/jobs/details/6019700620?utm_medium=api&utm_source=8d80829b",
       "query_origin": "machine learning engineer",
       "description_excerpt": "Description The AI and Computational Biologics group is an emerging team within Antibody Discovery and Engineering Department, which is a part of Orion\u2019s recently established Biologics R&D UK Centre in Cambridge. The group integrates physics-based modelling, AI/ML and experimental data to support the discovery and engineering of next-generation biologics, contributing to programmes spanning multis"
-    },
-    {
-      "title": "Applied AI Scientist (Data & Machine Learning)",
-      "company_listed": "Bentley Systems",
-      "company_sponsor": "Bentley Systems (UK) Ltd",
-      "match_score": 100,
-      "fit_score": 13,
-      "location": "London, UK",
-      "salary_min": 49687.71,
-      "salary_max": 49687.71,
-      "contract_type": null,
-      "posted_at": "2026-12-20T15:09:58Z",
-      "url": "https://www.adzuna.co.uk/jobs/details/6012453976?utm_medium=api&utm_source=8d80829b",
-      "query_origin": "data scientist",
-      "description_excerpt": "A data-focused professional who can help develop trustworthy AI systems and measure their effectiveness. What you will do Prepare and structure data for AI systems Build evaluation datasets and pipelines Run experiments and analyze results What they look for 2 years in data science or machine learning Strong Python and SQL skills Experience with LLMs or NLP Understanding of data quality and behavi"
     },
     {
       "title": "Machine Learning Engineer",
@@ -171,19 +156,19 @@
       "description_excerpt": "This role suits someone fascinated by IoT, machine learning, and AI who can transform data into useful information. What you will do Work with clients to understand their questions and needs. Dig into data-rich environments to find information patterns. Develop algorithms and systems with teammates. Use tools and frameworks to turn data points into objective answers. What they look for Experience "
     },
     {
-      "title": "Junior Data Scientist",
-      "company_listed": "CooperVision",
-      "company_sponsor": "CooperVision Manufacturing Limited",
+      "title": "Applied Scientist Intern - Multi-Person Tracking",
+      "company_listed": "Microsoft",
+      "company_sponsor": "Microsoft Limited",
       "match_score": 100,
-      "fit_score": 10,
-      "location": "Fareham, Hampshire",
-      "salary_min": 49620.79,
-      "salary_max": 49620.79,
-      "contract_type": null,
-      "posted_at": "2026-12-20T23:04:00Z",
-      "url": "https://www.adzuna.co.uk/jobs/details/6013814132?utm_medium=api&utm_source=8d80829b",
-      "query_origin": "data scientist",
-      "description_excerpt": "CooperVision is one of the world's leading manufacturers of soft contact lenses with a presence in over 100 countries. Being part of CooperVision means helping improve the way people see each day. It's more than making contact lenses, it's about giving lens wearers freedom and confidence to move about their daily lives. We're all about bright futures - for our people and those who wear our contact"
+      "fit_score": 11,
+      "location": "Cambridge, Cambridgeshire",
+      "salary_min": 58236,
+      "salary_max": 58236,
+      "contract_type": "contract",
+      "posted_at": "2026-12-23T10:15:48Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/6018100220?utm_medium=api&utm_source=8d80829b",
+      "query_origin": "research engineer",
+      "description_excerpt": "Overview Join CMD Labs, an applied science team within Microsoft Teams, and help advance the state of the art in multi-person tracking and video understanding. Our team develops innovative AI technologies to enhance meeting room experiences, tackling complex challenges such as reliably tracking multiple individuals in the presence of occlusions. During this 12-week research internship based in Cam"
     },
     {
       "title": "Junior Data Scientist",
@@ -286,7 +271,7 @@
       "salary_max": 70000,
       "contract_type": "permanent",
       "posted_at": "2026-12-21T17:41:47Z",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6016101392?se=mp3MqO4B8hGZbcVCaRecuA&utm_medium=api&utm_source=8d80829b&v=0542A8A246CA6FB2719CB9D3A1EA4078E4655A09",
+      "url": "https://www.adzuna.co.uk/jobs/details/6016101392?utm_medium=api&utm_source=8d80829b",
       "query_origin": "data scientist",
       "description_excerpt": "Data Scientist (Machine Learning / Industrial Analytics) \u00a355,000 - \u00a370,000  Specialist Training  Progress  Hybrid Working  Flexible Hours  Holiday Buy & Sell Scheme  Travel Didcot Are you a Data Scientist with strong Python and machine learning experience looking to work with cutting-edge analytical technology, developing advanced predictive models to solve complex industrial challenges? Do you wa"
     },
@@ -391,7 +376,7 @@
       "salary_max": 85000,
       "contract_type": null,
       "posted_at": "2026-12-22T15:58:17Z",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6017271678?se=8NEmpu4B8hGE75Njz_FK8A&utm_medium=api&utm_source=8d80829b&v=DDB685DE31FFF2CF5074ECDA5AE3357DB9F288D7",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6017271678?se=HNSmns4C8hGZYdK6z4Ms1g&utm_medium=api&utm_source=8d80829b&v=DDB685DE31FFF2CF5074ECDA5AE3357DB9F288D7",
       "query_origin": "machine learning engineer",
       "description_excerpt": "ML Engineer London/Horsham/Liverpool/Manchester (Hybrid, 3DPW in the office) Up to \u00a385,000  Bonus up to 25% VIQU are partnering with a leading financial services organisation undergoing a significant data and technology transformation, expanding its Machine Learning capability across the business. They are seeking an ML Engineer to take ownership of machine learning pipelines and the end-to-end op"
     },
@@ -426,36 +411,6 @@
       "description_excerpt": "AI R&D Software Engineer - Graduate Considered A fantastic opportunity for a Software Engineer to join an established technology company developing AI software for enterprise customers. Working within the R&D team, you'll use Python to build the core technology that powers AI features in commercial software products. Recent graduates and experienced Software Engineers are both encouraged to apply."
     },
     {
-      "title": "Data Scientist",
-      "company_listed": "Mobility",
-      "company_sponsor": "42Gears Mobility Systems (UK) Ltd",
-      "match_score": 100,
-      "fit_score": 9,
-      "location": "London, UK",
-      "salary_min": 58080.95,
-      "salary_max": 58080.95,
-      "contract_type": null,
-      "posted_at": "2026-12-20T15:09:59Z",
-      "url": "https://www.adzuna.co.uk/jobs/details/6012454064?utm_medium=api&utm_source=8d80829b",
-      "query_origin": "data scientist",
-      "description_excerpt": "This role suits someone who can work independently and communicate complex findings to stakeholders. What you will do Analyze large-scale datasets for supply and demand insights. Lead end-to-end A/B testing programs in business areas. Build and iterate on performance models for dealer partners. What they look for 7 years in data analysis with 3 in statistical modeling. Proficiency with R and/or Py"
-    },
-    {
-      "title": "Data Scientist - MTS",
-      "company_listed": "SFDC Netherlands B.V.",
-      "company_sponsor": "V Tech Services Ltd",
-      "match_score": 100,
-      "fit_score": 9,
-      "location": "UK",
-      "salary_min": 76180.29,
-      "salary_max": 76180.29,
-      "contract_type": null,
-      "posted_at": "2026-12-20T15:09:57Z",
-      "url": "https://www.adzuna.co.uk/jobs/details/6012453902?utm_medium=api&utm_source=8d80829b",
-      "query_origin": "data scientist",
-      "description_excerpt": "The Trust Intelligence Platform team develops ML pipelines to identify malicious activity on platforms. What you will do Build and deploy agentic AI systems and generative AI workflows Create detection models from prototype through deployment and monitoring Reduce noisy alerts while maintaining detection accuracy What they look for 2 years in applied data science or machine learning Deep expertise"
-    },
-    {
       "title": "AI Engineer",
       "company_listed": "TSG Resources, Inc.",
       "company_sponsor": "TSG",
@@ -481,7 +436,7 @@
       "salary_max": 78142.38,
       "contract_type": null,
       "posted_at": "2026-12-24T10:19:38Z",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6019707933?se=UvHrqu4B8hG9T98GgRMdPQ&utm_medium=api&utm_source=8d80829b&v=73A057E1E4813FD5D5C76501A869830D1397481E",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6019707933?se=sAjVos4C8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=8d80829b&v=73A057E1E4813FD5D5C76501A869830D1397481E",
       "query_origin": "ai engineer",
       "description_excerpt": "Job Description Purpose of the role To design, develop and improve software, utilising various engineering methodologies, that provides business, platform, and technology capabilities for our customers and colleagues. Accountabilities Development and delivery of high-quality software solutions by using industry aligned programming languages, frameworks, and tools. Ensuring that code is scalable, m"
     },
@@ -514,6 +469,21 @@
       "url": "https://www.adzuna.co.uk/jobs/details/6018524714?utm_medium=api&utm_source=8d80829b",
       "query_origin": "machine learning engineer",
       "description_excerpt": "Cadent Gas Ltd Turn data into insights that help shape safe, reliable services. As our Associate Data Science Analyst, you'll help turn complex data into meaningful insight that supports operational and business decision-making across Cadent. Working within our Data team, you'll apply statistical analysis, machine learning and data science techniques to solve real-world challenges, improve decisio"
+    },
+    {
+      "title": "Data Scientist (Aerospace)",
+      "company_listed": "SOTIIND SOTI India Private Ltd.",
+      "company_sponsor": "India Inc. Limited",
+      "match_score": 100,
+      "fit_score": 8,
+      "location": "UK",
+      "salary_min": 50413.75,
+      "salary_max": 50413.75,
+      "contract_type": null,
+      "posted_at": "2026-12-27T15:13:26Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/6022839144?utm_medium=api&utm_source=8d80829b",
+      "query_origin": "data scientist",
+      "description_excerpt": "The role owns larger technical work packages, guides junior contributors, and helps move models toward repeatable AI capabilities. What you will do Design perception and sensor-fusion pipelines combining various data types Select and implement appropriate methods for object detection, tracking and localization What they look for Strong experience with Python, deep-learning frameworks and Linux env"
     },
     {
       "title": "AI Engineer \u2013 Python and Simulation Modelling",
@@ -621,21 +591,6 @@
       "description_excerpt": "Our client is a digital and technology consultancy serving the public sector. Work on exciting public sector projects and make a positive difference in people's lives. We thrive on solving complex challenges through creative thinking and the latest tools and tech. As a Machine Learning Engineer, you'll research machine learning models and evaluate how they can be applied within our specialist doma"
     },
     {
-      "title": "Machine Learning Engineer",
-      "company_listed": "GE HealthCare",
-      "company_sponsor": "GB Healthcare Group Ltd",
-      "match_score": 100,
-      "fit_score": 7,
-      "location": "UK",
-      "salary_min": 45741.03,
-      "salary_max": 45741.03,
-      "contract_type": null,
-      "posted_at": "2026-12-20T04:07:34Z",
-      "url": "https://www.adzuna.co.uk/jobs/details/6011823867?utm_medium=api&utm_source=8d80829b",
-      "query_origin": "machine learning engineer",
-      "description_excerpt": "Job Description Summary The GE HealthCare Ultrasound business consists of ultrasound consoles, handheld ultrasound devices, and ultrasound IT solutions across 5 different market segments. There is a strong emphasis on development of AI solutions for our ultrasound products so we can create additional value for customers and patients. We aim to grow our offerings via organic as well as inorganic de"
-    },
-    {
       "title": "Machine Learning Implementation Engineer",
       "company_listed": "Hackajob Ltd",
       "company_sponsor": "HACKAJOB LTD",
@@ -726,6 +681,21 @@
       "description_excerpt": "White Collar Factory (95009), United Kingdom, London, London Distinguished Engineer - Machine Learning Job Title: Distinguished Engineer - Machine Learning Location: London-Hybrid Working Pattern: 3 days in-office (Tuesday-Thursday) and 2 days remote. Our Mission We\u2019re on a mission to be a force for good in lending. Throughout our almost 30-year history, we\u2019ve consistently been recognised as a gre"
     },
     {
+      "title": "Distinguished Engineer - Machine Learning",
+      "company_listed": "Capital One UK",
+      "company_sponsor": "CAPITAL ONE (EUROPE) PLC",
+      "match_score": 100,
+      "fit_score": 7,
+      "location": "UK",
+      "salary_min": 80794.45,
+      "salary_max": 80794.45,
+      "contract_type": "permanent",
+      "posted_at": "2026-12-28T07:41:07Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/6023305705?utm_medium=api&utm_source=8d80829b",
+      "query_origin": "machine learning engineer",
+      "description_excerpt": "White Collar Factory (95009), United Kingdom, London, London Distinguished Engineer - Machine Learning Job Title: Distinguished Engineer - Machine Learning Location: London-Hybrid Working Pattern: 3 days in-office (Tuesday-Thursday) and 2 days remote. Our Mission We\u2019re on a mission to be a force for good in lending. Throughout our almost 30-year history, we\u2019ve consistently been recognised as a gre"
+    },
+    {
       "title": "AI and Machine Learning Specialists \u2013 UK",
       "company_listed": "Axiom ",
       "company_sponsor": "Axiom Brighton Limited T/A Nostos",
@@ -751,7 +721,7 @@
       "salary_max": 56561.12,
       "contract_type": null,
       "posted_at": "2026-12-24T10:25:33Z",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6019708626?se=5J_mpu4B8hGE75Njz_FK8A&utm_medium=api&utm_source=8d80829b&v=9E8CA61455ABD6F2095AC489162E0B69154B4AA5",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6019708626?se=HNSmns4C8hGZYdK6z4Ms1g&utm_medium=api&utm_source=8d80829b&v=9E8CA61455ABD6F2095AC489162E0B69154B4AA5",
       "query_origin": "machine learning engineer",
       "description_excerpt": "Job Description Purpose of the role To design, develop, implement, and support mathematical, statistical, and machine learning models and analytics used in business decision-making Accountabilities Design analytics and modelling solutions to complex business problems using domain expertise. Collaboration with technology to specify any dependencies required for analytical solutions, such as data, d"
     },
@@ -786,21 +756,6 @@
       "description_excerpt": "Salary: \u00a350,000 - 70,000 per year Requirements: Strong data engineering and SQL experience Experience with relational data modelling, schemas and data transformation Experience building data pipelines and automated workflows Experience integrating REST APIs and disparate data sources Exposure to AI technologies through commercial or personal projects Ability to work collaboratively and solve compl"
     },
     {
-      "title": "Applied AI Scientist (Data & Machine Learning)",
-      "company_listed": "Bentley Systems",
-      "company_sponsor": "Bentley Systems (UK) Ltd",
-      "match_score": 100,
-      "fit_score": 7,
-      "location": "London, UK",
-      "salary_min": 61868.85,
-      "salary_max": 61868.85,
-      "contract_type": null,
-      "posted_at": "2026-12-20T04:07:17Z",
-      "url": "https://www.adzuna.co.uk/jobs/details/6011823526?utm_medium=api&utm_source=8d80829b",
-      "query_origin": "machine learning engineer",
-      "description_excerpt": "Hybrid London, London, United Kingdom Full time R401 Location: London, Hybrid Position Summary Generative AI is changing how people across Bentley find, use, and act on data and knowledge. We are building a growing portfolio of AI systems, from agents that work with our data platforms to retrieval and knowledge systems, and we need them to be accurate, trustworthy, and measurable. We are looking f"
-    },
-    {
       "title": "ML/AI Engineer",
       "company_listed": "Lloyds Bank",
       "company_sponsor": "Lloyds Bank plc",
@@ -811,7 +766,7 @@
       "salary_max": 80780,
       "contract_type": null,
       "posted_at": "2026-12-25T10:05:17Z",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6020656884?se=SBWep-4B8hGA29YnOt3neg&utm_medium=api&utm_source=8d80829b&v=1CD695961E5839780E5EA7719D70363E9E98A49E",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6020656884?se=ELZIn84C8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=8d80829b&v=1CD695961E5839780E5EA7719D70363E9E98A49E",
       "query_origin": "machine learning engineer",
       "description_excerpt": "End Date Wednesday 06 January 2027 Salary Range \u00a374,160 - \u00a382,400 We support flexible working \u2013 click here for more information on flexible working options Flexible Working Options Hybrid Working, Job Share Job Description Summary . Job Description Job Title: ML/AI Engineer LOCATION(S): Manchester HOURS: Full time SALARY: \u00a372,702 - \u00a380,780 WORKING PATTERN: Hybrid Our work style is hybrid, which in"
     },
@@ -871,7 +826,7 @@
       "salary_max": 90000,
       "contract_type": null,
       "posted_at": "2026-12-25T22:33:23Z",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6021180432?se=8jUUqO4B8hGZbcVCaRecuA&utm_medium=api&utm_source=8d80829b&v=B6EF5E09EF1DB8F98FD45B80C74F5050108E928D",
+      "url": "https://www.adzuna.co.uk/jobs/details/6021180432?utm_medium=api&utm_source=8d80829b",
       "query_origin": "data scientist",
       "description_excerpt": "PRICING DATA SCIENTIST UP TO \u00a390,000 BERKSHIRE This is an exciting opportunity to join a growing business in the UK insurance market, where you'll play a key role in developing and enhancing their pricing capabilities. You'll work across a range of advanced analytics, machine learning and pricing optimisation projects, taking ownership of technical work that directly impacts commercial performance"
     },
@@ -886,9 +841,24 @@
       "salary_max": 65000,
       "contract_type": null,
       "posted_at": "2026-12-25T16:14:25Z",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6020960815?se=8jUUqO4B8hGZbcVCaRecuA&utm_medium=api&utm_source=8d80829b&v=45EC144679E70668D1834F66B650317038E270A1",
+      "url": "https://www.adzuna.co.uk/jobs/details/6020960815?utm_medium=api&utm_source=8d80829b",
       "query_origin": "data scientist",
       "description_excerpt": "Data Scientist - Credit Risk \u00a355-65,000 London THE COMPANY This business are a dynamic and fast-paced lender and are seeking a driven and experienced individual to join their team in building out their predictive models using cutting-edge Machine Learning techniques. This role is an opportunity for someone to be part of a successful company which is continuing to grow whilst driving impact in your"
+    },
+    {
+      "title": "Pricing Data Scientist",
+      "company_listed": "Harnham - Data & Analytics Recruitment",
+      "company_sponsor": "Data Inc UK Ltd",
+      "match_score": 100,
+      "fit_score": 7,
+      "location": "Berkshire, South East England",
+      "salary_min": 90000,
+      "salary_max": 90000,
+      "contract_type": null,
+      "posted_at": "2026-12-28T10:40:44Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/6023438339?utm_medium=api&utm_source=8d80829b",
+      "query_origin": "data scientist",
+      "description_excerpt": "Pricing Data Scientist Location: Berkshire (Hybrid) Salary: Up to \u00a390,000 An exciting opportunity for a Pricing Data Scientist to join a growing analytics function. You will play a key role in developing advanced pricing models, applying machine learning and shaping commercial pricing strategy. The Company They are an established organisation investing in data science and advanced analytics to imp"
     },
     {
       "title": "GTM Data Scientist",
@@ -916,7 +886,7 @@
       "salary_max": 48634.41,
       "contract_type": null,
       "posted_at": "2026-12-22T10:15:43Z",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6016943105?se=mp3MqO4B8hGZbcVCaRecuA&utm_medium=api&utm_source=8d80829b&v=67151320638552652165C1E2F0EE192B64CB1159",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6016943105?se=AMZ-oM4C8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=8d80829b&v=67151320638552652165C1E2F0EE192B64CB1159",
       "query_origin": "data scientist",
       "description_excerpt": "Job Description Purpose of the role To use innovative data analytics and machine learning techniques to extract valuable insights from the bank's data reserves, leveraging these insights to inform strategic decision-making, improve operational efficiency, and drive innovation across the organisation. Accountabilities Identification, collection, extraction of data from various sources, including in"
     },
@@ -971,12 +941,12 @@
       "company_sponsor": "UK DIGITAL SERVICES LTD",
       "match_score": 100,
       "fit_score": 7,
-      "location": "Birmingham, West Midlands",
+      "location": "UK",
       "salary_min": 70000,
       "salary_max": 90000,
       "contract_type": "permanent",
-      "posted_at": "2026-12-23T20:03:00Z",
-      "url": "https://www.adzuna.co.uk/jobs/details/6018743286?utm_medium=api&utm_source=8d80829b",
+      "posted_at": "2026-12-22T20:13:10Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/6017451943?utm_medium=api&utm_source=8d80829b",
       "query_origin": "ai engineer",
       "description_excerpt": "AI Engineer Location: London or Birmingham (Hybrid Working) Salary: \u00a370,000 - \u00a390,000 (Depending on Experience) Job Type: Permanent We're partnering with a large, forward-thinking organisation that is making significant investments in Artificial Intelligence, automation, and digital transformation. As part of a growing technology team, you'll play a key role in designing and delivering intelligent"
     },
@@ -986,12 +956,12 @@
       "company_sponsor": "UK DIGITAL SERVICES LTD",
       "match_score": 100,
       "fit_score": 7,
-      "location": "UK",
+      "location": "Birmingham, West Midlands",
       "salary_min": 70000,
       "salary_max": 90000,
       "contract_type": "permanent",
-      "posted_at": "2026-12-22T20:13:10Z",
-      "url": "https://www.adzuna.co.uk/jobs/details/6017451943?utm_medium=api&utm_source=8d80829b",
+      "posted_at": "2026-12-23T20:03:00Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/6018743286?utm_medium=api&utm_source=8d80829b",
       "query_origin": "ai engineer",
       "description_excerpt": "AI Engineer Location: London or Birmingham (Hybrid Working) Salary: \u00a370,000 - \u00a390,000 (Depending on Experience) Job Type: Permanent We're partnering with a large, forward-thinking organisation that is making significant investments in Artificial Intelligence, automation, and digital transformation. As part of a growing technology team, you'll play a key role in designing and delivering intelligent"
     },
@@ -1009,21 +979,6 @@
       "url": "https://www.adzuna.co.uk/jobs/details/6020173292?utm_medium=api&utm_source=8d80829b",
       "query_origin": "ai engineer",
       "description_excerpt": "Job Description This is the Job We\u2019re looking for an AI Engineer who has genuinely built AI and machine learning systems, not simply worked alongside them. This is a highly hands on engineering role where you\u2019ll design, write, test, deploy and improve production AI solutions, taking technical ownership from the initial problem through to live operation and ongoing optimisation. Supporting our Road"
-    },
-    {
-      "title": "AI Data Engineer",
-      "company_listed": "Zip Co Limited",
-      "company_sponsor": "Korean Zip Ltd",
-      "match_score": 100,
-      "fit_score": 7,
-      "location": "UK",
-      "salary_min": 59644.81,
-      "salary_max": 59644.81,
-      "contract_type": null,
-      "posted_at": "2026-12-20T15:09:59Z",
-      "url": "https://www.adzuna.co.uk/jobs/details/6012454051?utm_medium=api&utm_source=8d80829b",
-      "query_origin": "ai engineer",
-      "description_excerpt": "A data engineer who can create reliable data products and work across the engineering lifecycle. What you will do Build and maintain data pipelines for AI and machine learning Create trusted datasets from various data sources Develop scalable batch and streaming data pipelines Collaborate with engineering teams on technical designs What they look for Experience in data engineering with production "
     },
     {
       "title": "Junior Software Engineer",
@@ -1081,7 +1036,7 @@
       "salary_max": 120000,
       "contract_type": "contract",
       "posted_at": "2026-12-23T18:17:13Z",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6018672156?se=cOnirO4B8hGE75Njz_FK8A&utm_medium=api&utm_source=8d80829b&v=398AA426214FEE259DEC13D68324A98C80847FB2",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6018672156?se=WEsBpc4C8hGZYdK6z4Ms1g&utm_medium=api&utm_source=8d80829b&v=398AA426214FEE259DEC13D68324A98C80847FB2",
       "query_origin": "research engineer",
       "description_excerpt": "AI Research Engineer (LLMs / Computer Vision) Central London (4-5 days a week in the office) | Full-time \u00a380,000 to \u00a3120,000  Equity Twice-Yearly Salary Reviews  4 Weeks Working from Anywhere  Visa Sponsorship Available Have you built and tested AI agents and trained your own models to solve problems in a live product? Would you like to follow your research into production and see how it changes t"
     },
@@ -1129,6 +1084,21 @@
       "url": "https://www.adzuna.co.uk/jobs/details/6017777896?utm_medium=api&utm_source=8d80829b",
       "query_origin": "machine learning engineer",
       "description_excerpt": "Introduction A career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic partners, robust IBM technology, and Red Hat, you'll have the tools to drive meaningful change and accelerate client impact. At IBM Consultin"
+    },
+    {
+      "title": "Graduate Data and Digital Programme",
+      "company_listed": "Severn Trent Water",
+      "company_sponsor": "Severn Trent",
+      "match_score": 100,
+      "fit_score": 6,
+      "location": "UK",
+      "salary_min": 0,
+      "salary_max": 5,
+      "contract_type": "contract",
+      "posted_at": "2026-12-27T17:36:07Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/6022907056?utm_medium=api&utm_source=8d80829b",
+      "query_origin": "machine learning engineer",
+      "description_excerpt": "LET'S CUT STRAIGHT TO IT At Severn Trent, we believe everyone deserves more. More care for the environment, more sustainable initiatives, and more support for the communities we serve. That's why we're on a mission to deliver bigger and better things, and we need passionate graduates like you to help us achieve our goals. Our people and culture are the heart of our success. We're proud to be in th"
     },
     {
       "title": "Data Science Associate",
@@ -1191,36 +1161,6 @@
       "description_excerpt": "LET'S CUT STRAIGHT TO IT At Severn Trent, we believe everyone deserves more. More care for the environment, more sustainable initiatives, and more support for the communities we serve. That's why we're on a mission to deliver bigger and better things, and we need passionate graduates like you to help us achieve our goals. Our people and culture are the heart of our success. We're proud to be in th"
     },
     {
-      "title": "Postdoctoral Research Associate in Epidemiology and Health Data Science",
-      "company_listed": "Queen Mary University of London",
-      "company_sponsor": "Queen Mary University of London",
-      "match_score": 100,
-      "fit_score": 6,
-      "location": "UK",
-      "salary_min": 0,
-      "salary_max": 59773,
-      "contract_type": "contract",
-      "posted_at": "2026-12-22T17:48:42Z",
-      "url": "https://www.adzuna.co.uk/jobs/details/6017355904?utm_medium=api&utm_source=8d80829b",
-      "query_origin": "data scientist",
-      "description_excerpt": "Postdoctoral Research Associate in Epidemiology and Health Data Science Opportunity ID 12029 Faculty Medicine & Dentistry Location QM London Contract Type Fixed Term Duration 12 months Working Patterns Full Time Full Time Equivalent (FTE) 1.00 Working Hours (Per Week) 35.00 Salary Range \u00a338,419 - \u00a351,755 per annum Job Pack Contact Details Daniel Stow, Lecturer in Applied Epidemiology About the Rol"
-    },
-    {
-      "title": "Research Assistant /Associate: AI / Data Science (Fixed Term)",
-      "company_listed": "University of Cambridge",
-      "company_sponsor": "Clare Hall, University of Cambridge",
-      "match_score": 100,
-      "fit_score": 6,
-      "location": "UK",
-      "salary_min": 0,
-      "salary_max": 5,
-      "contract_type": "contract",
-      "posted_at": "2026-12-26T17:35:51Z",
-      "url": "https://www.adzuna.co.uk/jobs/details/6022028496?utm_medium=api&utm_source=8d80829b",
-      "query_origin": "data scientist",
-      "description_excerpt": "Fixed-term: The funds for this post are available until 11 April 2027 in the first instance. A position exists for a Research Assistant / Associate in the AI for Materials group at the Ray Dolby Centre, Cavendish Laboratory, Department of Physics, University of Cambridge. The role holder will contribute to a 3 month sprint project that uses AI to auto-extract data from scientific literature for ol"
-    },
-    {
       "title": "2027 Operations Analyst AI & Data Science Graduate Apprenticeship Programme Glasgow",
       "company_listed": "Hackajob Ltd",
       "company_sponsor": "HACKAJOB LTD",
@@ -1249,6 +1189,36 @@
       "url": "https://www.adzuna.co.uk/jobs/details/6018542325?utm_medium=api&utm_source=8d80829b",
       "query_origin": "data scientist",
       "description_excerpt": "Our client is a leading British bank. Annual Salary \u00a325,200  benefits Getting qualified. It's a huge achievement that can completely change your prospects - but it's not always open to everyone, whether that's due to the cost of university or the timing not being right. But with our apprenticeships, all that can change click apply for full job details"
+    },
+    {
+      "title": "Junior / Trainee AI Data Engineer",
+      "company_listed": "NEWTO TRAINING LIMITED",
+      "company_sponsor": "Newto Training Limited",
+      "match_score": 100,
+      "fit_score": 6,
+      "location": "South West London, London",
+      "salary_min": 60000,
+      "salary_max": 60000,
+      "contract_type": null,
+      "posted_at": "2026-12-23T14:50:17Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/6018497783?utm_medium=api&utm_source=8d80829b",
+      "query_origin": "ai engineer",
+      "description_excerpt": "Junior / Trainee AI Data Engineer Salary \u00a330,000 - \u00a360,000 Get Certified, Get Noticed, Get Hired (No Experience Needed) Every AI tool, dashboard, and business decision relies on data, and employers are struggling to find enough qualified professionals. Experienced AI Data Engineers earn upwards of \u00a358,000, and demand is growing as AI spreads across every sector. Newto Training's AI Data Engineer C"
+    },
+    {
+      "title": "Junior / Trainee AI Data Engineer",
+      "company_listed": "NEWTO TRAINING LIMITED",
+      "company_sponsor": "Newto Training Limited",
+      "match_score": 100,
+      "fit_score": 6,
+      "location": "North London, London",
+      "salary_min": 60000,
+      "salary_max": 60000,
+      "contract_type": null,
+      "posted_at": "2026-12-23T14:49:17Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/6018491397?utm_medium=api&utm_source=8d80829b",
+      "query_origin": "ai engineer",
+      "description_excerpt": "Junior / Trainee AI Data Engineer Salary \u00a330,000 - \u00a360,000 *This is a self-funded career programme with a guaranteed job on completion or 100% of your course fees back* Get Certified, Get Noticed, Get Hired (No Experience Needed) Every AI tool, dashboard, and business decision relies on data, and employers are struggling to find enough qualified professionals. Experienced AI Data Engineers earn up"
     },
     {
       "title": "Junior Software Engineer",
@@ -1311,6 +1281,21 @@
       "description_excerpt": "Junior Embedded Software Engineer required by an established, innovative technology company in Chichester that's investing in the development of its next generation of embedded software products. This is a fantastic opportunity for an engineer with some commercial embedded software experience who wants to develop their technical skills, take on greater responsibility and work with modern AI-assist"
     },
     {
+      "title": "Junior .NET Software Engineer",
+      "company_listed": "Indra Group UK & Ireland",
+      "company_sponsor": "INDRA LTD",
+      "match_score": 100,
+      "fit_score": 6,
+      "location": "Reading, Berkshire",
+      "salary_min": 36294.56,
+      "salary_max": 36294.56,
+      "contract_type": null,
+      "posted_at": "2026-12-27T15:13:26Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/6022839080?utm_medium=api&utm_source=8d80829b",
+      "query_origin": "junior software engineer",
+      "description_excerpt": "A motivated individual with programming fundamentals looking to grow in a technical environment. What you will do Develop and maintain software components for the GuardianUTM platform Investigate and resolve software defects and technical issues Participate in code reviews and design sessions Work with experienced engineers to translate requirements into solutions Continuously develop technical sk"
+    },
+    {
       "title": "Graduate Software Engineer",
       "company_listed": "CV SCREEN LTD.",
       "company_sponsor": "C-Screens Limited",
@@ -1324,21 +1309,6 @@
       "url": "https://www.adzuna.co.uk/jobs/details/6018518125?utm_medium=api&utm_source=8d80829b",
       "query_origin": "junior software engineer",
       "description_excerpt": "Graduate Software Engineer Manchester (Hybrid) Salary from \u00a335,000  Benefits CV Screen is delighted to be recruiting a Graduate Software Engineer for a fast-growing technology business in Manchester. Our client builds innovative solutions for the environmental and infrastructure sector and is expanding its software team. The role starts at \u00a335,000, comes with a share scheme and lets you work from "
-    },
-    {
-      "title": "Associate Product Design",
-      "company_listed": "Robinhood",
-      "company_sponsor": "Robinhood U.K Ltd.",
-      "match_score": 100,
-      "fit_score": 6,
-      "location": "New York, Lincoln",
-      "salary_min": 41614.02,
-      "salary_max": 41614.02,
-      "contract_type": null,
-      "posted_at": "2026-12-20T15:09:57Z",
-      "url": "https://www.adzuna.co.uk/jobs/details/6012453884?utm_medium=api&utm_source=8d80829b",
-      "query_origin": "research engineer",
-      "description_excerpt": "For bold thinkers who want to shape the future of finance through new design solutions. What you will do Execute design work for product features from wireframes to final visual designs. Collaborate with Product, Engineering, Research, and Data teams on user-centered solutions. Translate business and technical requirements into intuitive design solutions. Ensure designs comply with accessibility s"
     },
     {
       "title": "Experimental Physicist - Graduate Considered",
@@ -1386,19 +1356,19 @@
       "description_excerpt": "Our client is a cyber security company. Our client's mission is to deliver high-end security research and bespoke solutions to some of the most interesting cyber security clients in the UK. In practice, this means that we have built a world-class team of vulnerability researchers, reverse engineers, and high-assurance software engineers. Our client is looking for talented individuals with an activ"
     },
     {
-      "title": "Associate Professor in Engineering Science (Computer Engineering Hardware)",
-      "company_listed": "University of Oxford",
-      "company_sponsor": "University of Oxford",
+      "title": "KTP Postdoctoral Research Associate",
+      "company_listed": "Queen Mary University of London",
+      "company_sponsor": "Queen Mary University of London",
       "match_score": 100,
       "fit_score": 6,
       "location": "UK",
       "salary_min": 0,
-      "salary_max": 5,
-      "contract_type": null,
-      "posted_at": "2026-12-24T17:36:26Z",
-      "url": "https://www.adzuna.co.uk/jobs/details/6020100237?utm_medium=api&utm_source=8d80829b",
+      "salary_max": 641,
+      "contract_type": "contract",
+      "posted_at": "2026-12-27T17:36:07Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/6022907106?utm_medium=api&utm_source=8d80829b",
       "query_origin": "research engineer",
-      "description_excerpt": "The Department of Engineering Science intends to appoint an Associate Professor of Engineering Science (Computer Engineering Hardware) from August 2027 or as soon as possible thereafter. The successful candidate will work at the Department of Engineering Science (Central Oxford, OX1 3PJ) and will be offered a Tutorial Fellowship at Christ Church under arrangements described in the Job Description."
+      "description_excerpt": "KTP Postdoctoral Research Associate Opportunity ID 12428 Faculty Science & Engineering Location QM London Contract Type Fixed Term Duration 24 months Working Patterns Full Time Full Time Equivalent (FTE) 1.00 Salary Range \u00a339,187 - \u00a352,790 per annum Job Pack Contact Details Dr Mona Jaber m.jaber@qmul.ac.uk Reader About the Role About the Role Lead the development and commercialisation of an AI-ena"
     },
     {
       "title": "Trainee AI Engineer \u2013 No Experience Needed",
@@ -1466,12 +1436,12 @@
       "company_sponsor": "Sterling",
       "match_score": 100,
       "fit_score": 5,
-      "location": "The City, Central London",
+      "location": "UK",
       "salary_min": 210000,
       "salary_max": 210000,
       "contract_type": null,
-      "posted_at": "2026-12-23T14:52:31Z",
-      "url": "https://www.adzuna.co.uk/jobs/details/6018512950?utm_medium=api&utm_source=8d80829b",
+      "posted_at": "2026-12-23T14:51:33Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/6018506253?utm_medium=api&utm_source=8d80829b",
       "query_origin": "machine learning engineer",
       "description_excerpt": "Role: Applied AI Engineer Location: UK (Remote) Salary: $180,000 \u2013 $210,000  Competitive Equity AI Start-up | Real-Time Clinical AI Agents | Production AI Engineering We're partnered with an ambitious, early-stage AI start-up developing advanced artificial intelligence solutions for the healthcare and mental health sector. Founded by psychiatrists, clinical psychologists and AI researchers, the bu"
     },
@@ -1481,12 +1451,12 @@
       "company_sponsor": "Sterling",
       "match_score": 100,
       "fit_score": 5,
-      "location": "UK",
+      "location": "The City, Central London",
       "salary_min": 210000,
       "salary_max": 210000,
       "contract_type": null,
-      "posted_at": "2026-12-23T14:51:33Z",
-      "url": "https://www.adzuna.co.uk/jobs/details/6018506253?utm_medium=api&utm_source=8d80829b",
+      "posted_at": "2026-12-23T14:52:31Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/6018512950?utm_medium=api&utm_source=8d80829b",
       "query_origin": "machine learning engineer",
       "description_excerpt": "Role: Applied AI Engineer Location: UK (Remote) Salary: $180,000 \u2013 $210,000  Competitive Equity AI Start-up | Real-Time Clinical AI Agents | Production AI Engineering We're partnered with an ambitious, early-stage AI start-up developing advanced artificial intelligence solutions for the healthcare and mental health sector. Founded by psychiatrists, clinical psychologists and AI researchers, the bu"
     },
@@ -1581,6 +1551,21 @@
       "description_excerpt": "Sensor Tower\u2019s digital intelligence platform provides unparalleled insight into market trends, advertising, competitor\u2019s strategies, and consumer/user audience across mobile, web, and gaming. Sensor Tower\u2019s insights are trusted by more than 2,500 enterprises worldwide across tech, retail/commerce, entertainment/media, gaming, consumer packaged goods and finance. About the Role Data Scientists at S"
     },
     {
+      "title": "VodafoneThree 2027 Level 6 Data Scientist Apprenticeship",
+      "company_listed": "Vodafone",
+      "company_sponsor": "Vodafone Group Services Limited",
+      "match_score": 100,
+      "fit_score": 5,
+      "location": "UK",
+      "salary_min": 0,
+      "salary_max": 5,
+      "contract_type": null,
+      "posted_at": "2026-12-27T17:36:13Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/6022908597?utm_medium=api&utm_source=8d80829b",
+      "query_origin": "machine learning engineer",
+      "description_excerpt": "Location: Newbury office  Hybrid* Salary: \u00a327,571 per year, plus annual performance bonus and VodafoneThree benefits Working Hours: Full time, 37.5 hours per week - Monday to Friday Start date: September 2027 Who We Are We're here to build a network the UK can count on - one that connects people, places and potential. At VodafoneThree, we're not just expanding connectivity, we're reimagining what "
+    },
+    {
       "title": "Financial Crime Data Scientist | S3 | D-FACT | Milton Keynes | Internal Mobility",
       "company_listed": "Santander UK",
       "company_sponsor": "Santander UK PLC",
@@ -1596,21 +1581,6 @@
       "description_excerpt": "Financial Crime Data Scientist | S3 | D-FACT | Milton Keynes | Internal Mobility Country: United Kingdom IT STARTS HERE Santander ( www.santander.com ) is evolving from a global, high-impact brand into a technology-driven organisation , and our people are at the heart of this journey. Together , we are driving a customer-centric transformation that values bold thinking, innovation , and the courag"
     },
     {
-      "title": "Applied AI Engineer",
-      "company_listed": "AECOM",
-      "company_sponsor": "AECOM LIMITED",
-      "match_score": 100,
-      "fit_score": 5,
-      "location": "Manchester, Greater Manchester",
-      "salary_min": 50268.04,
-      "salary_max": 50268.04,
-      "contract_type": null,
-      "posted_at": "2026-12-20T04:07:04Z",
-      "url": "https://www.adzuna.co.uk/jobs/details/6011823135?utm_medium=api&utm_source=8d80829b",
-      "query_origin": "machine learning engineer",
-      "description_excerpt": "Company Description Work with Us. Change the World. At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the world's most complex challenges and build legacie"
-    },
-    {
       "title": "Data Scientist",
       "company_listed": "Ocho",
       "company_sponsor": "Kocho Group Ltd",
@@ -1621,7 +1591,7 @@
       "salary_max": 75000,
       "contract_type": "contract",
       "posted_at": "2026-12-21T19:53:45Z",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6016204459?se=8jUUqO4B8hGZbcVCaRecuA&utm_medium=api&utm_source=8d80829b&v=64D0410679B36972EAA4C8BC803185DA0A7AF254",
+      "url": "https://www.adzuna.co.uk/jobs/details/6016204459?utm_medium=api&utm_source=8d80829b",
       "query_origin": "data scientist",
       "description_excerpt": "Data Scientist | 12-Month Contract | Belfast (Hybrid) | \u00a370K  per annum You must be currently based in Northern Ireland to apply! Are you a curious data scientist who would rather work out the answer than be told it? This is a 12-month contract in a new customer analytics team at a major global financial markets business in Belfast. There's a real chance of the role becoming permanent. The role Yo"
     },
@@ -1716,6 +1686,21 @@
       "description_excerpt": "At Precisely, we're not just building software \u2014 we're shaping the future of data integrity. As a global leader in data quality, data enrichment, and location intelligence, Precisely helps thousands of the world's most trusted brands make confident decisions with data they can rely on. We're an AI-first organization, which means artificial intelligence isn't a buzzword here \u2014 it's woven into how w"
     },
     {
+      "title": "Pricing Data Scientist",
+      "company_listed": "Harnham - Data & Analytics Recruitment",
+      "company_sponsor": "Data Inc UK Ltd",
+      "match_score": 100,
+      "fit_score": 5,
+      "location": "South East England, UK",
+      "salary_min": 80000,
+      "salary_max": 90000,
+      "contract_type": null,
+      "posted_at": "2026-12-27T16:22:09Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/6022844532?utm_medium=api&utm_source=8d80829b",
+      "query_origin": "data scientist",
+      "description_excerpt": "Pricing Data Scientist South East England (2 dpw)\u00a380,000 - \u00a390,000  BonusAn exciting opportunity for a Pricing Data Scientist to join a growing data science function within a well-established organisation. This role offers the chance to develop sophisticated pricing models, influence commercial decisions and play a key part in building a new data science capability from the ground up. The Company "
+    },
+    {
       "title": "NSL- Data Scientist",
       "company_listed": "Hackajob Ltd",
       "company_sponsor": "HACKAJOB LTD",
@@ -1729,6 +1714,21 @@
       "url": "https://www.adzuna.co.uk/jobs/details/6018518925?utm_medium=api&utm_source=8d80829b",
       "query_origin": "data scientist",
       "description_excerpt": "Our client is the digital and intelligence arm of a major defence company. Location(s): UK, Europe & Africa : UK : London Our client is home to 4,500 digital, cyber and intelligence experts. We work collaboratively across 10 countries to collect, connect and understand complex data, so that governments, nation states, armed forces and commercial businesses can unlock digital advantage in the most "
+    },
+    {
+      "title": "Data Scientist - Genomics",
+      "company_listed": "RCH",
+      "company_sponsor": "Braemar RCH Ltd",
+      "match_score": 100,
+      "fit_score": 5,
+      "location": "UK",
+      "salary_min": 63501.38,
+      "salary_max": 63501.38,
+      "contract_type": null,
+      "posted_at": "2026-12-27T15:13:25Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/6022839032?utm_medium=api&utm_source=8d80829b",
+      "query_origin": "data scientist",
+      "description_excerpt": "Genomics data analysis role supporting research studies and clinical care for pediatric health conditions. What you will do Implement approaches to analyze genomic sequencing and clinical data Provide expertise on study design and execute data analyses Support diagnostic, therapeutic and outcome research studies What they look for Master&x27;s degree with 4 years experience or Doctorate with 6 yea"
     },
     {
       "title": "Data Scientist (AI Engineer)",
@@ -1746,6 +1746,21 @@
       "description_excerpt": "New Role: Data Scientist (AI Engineer) Salary: Up to \u00a390,000  Excellent Benefits Location: London (hybrid) AI is transforming how businesses make decisions, and this role sits at the heart of that change. Supporting the growth of an underwriting analytics capability focused on building practical AI solutions that improve decision-making, automate manual processes and deliver measurable commercial "
     },
     {
+      "title": "Data Scientist - Model Developer",
+      "company_listed": "Capital One UK",
+      "company_sponsor": "CAPITAL ONE (EUROPE) PLC",
+      "match_score": 100,
+      "fit_score": 5,
+      "location": "UK",
+      "salary_min": 57025.99,
+      "salary_max": 57025.99,
+      "contract_type": "permanent",
+      "posted_at": "2026-12-28T07:41:06Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/6023305674?utm_medium=api&utm_source=8d80829b",
+      "query_origin": "data scientist",
+      "description_excerpt": "Nottingham Trent House (95002), United Kingdom, Nottingham, Nottinghamshire Data Scientist - Model Developer Job Title: Data Scientist - Model Developer / Statistician Location: Nottingham - Hybrid Working Pattern: 3 days in-office (Tuesday-Thursday) and 2 days remote. Our Mission We\u2019re on a mission to be a force for good in lending. Throughout our almost 30-year history, we\u2019ve consistently been r"
+    },
+    {
       "title": "Data Scientist (Outside ir35 contract)",
       "company_listed": "Kennedy Pearce Consulting",
       "company_sponsor": "N Consulting Ltd",
@@ -1756,7 +1771,7 @@
       "salary_max": 130000,
       "contract_type": "contract",
       "posted_at": "2026-12-22T20:21:25Z",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6017456732?se=mp3MqO4B8hGZbcVCaRecuA&utm_medium=api&utm_source=8d80829b&v=6AF4333A5CC9770224AE94DEA59BDD48F193D034",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6017456732?se=AMZ-oM4C8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=8d80829b&v=6AF4333A5CC9770224AE94DEA59BDD48F193D034",
       "query_origin": "data scientist",
       "description_excerpt": "Remote with London team meetups \u00b7 Initial 6-month contract \u00b7 ASAP start I'm recruiting for a 15-person AI company with a team across the UK, Slovakia and the US. Its platform uses digital twins of audiences and communities to simulate how people might respond to campaigns, messaging or policy decisions before they go live. You'll build, run and test large-scale behavioural models, evaluate simulat"
     },
@@ -1806,6 +1821,21 @@
       "description_excerpt": "Peterborough, United Kingdom Full time R0000404551 Career Area: Technology, Digital and Data Job Description: Your Work Shapes the World at Caterpillar Inc. When you join Caterpillar, you're joining a global team who cares not just about the work we do - but also about each other. We are the makers, problem solvers, and future world builders who are creating stronger, more sustainable communities."
     },
     {
+      "title": "2027 Special Executions Group Summer Analyst",
+      "company_listed": "Financial Technology Partners",
+      "company_sponsor": "Partners Group (UK) Ltd.",
+      "match_score": 100,
+      "fit_score": 5,
+      "location": "New York, Lincoln",
+      "salary_min": 47790.71,
+      "salary_max": 47790.71,
+      "contract_type": null,
+      "posted_at": "2026-12-27T15:13:24Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/6022838944?utm_medium=api&utm_source=8d80829b",
+      "query_origin": "data scientist",
+      "description_excerpt": "A detail-oriented student with strong analytical skills interested in finance and data science. What you will do Support investment bankers and clients to understand financial drivers. Analyze financial datasets to develop growth narratives. Build data visualizations and models to communicate findings. What they look for Graduating December 2027 - June 2028 with Finance &amp; Data Science degree. "
+    },
+    {
       "title": "Data Engineer",
       "company_listed": "Valtech",
       "company_sponsor": "Valtech Limited",
@@ -1849,6 +1879,21 @@
       "url": "https://www.adzuna.co.uk/jobs/details/6019704664?utm_medium=api&utm_source=8d80829b",
       "query_origin": "ai engineer",
       "description_excerpt": "Ready for a challenge? Then Just Eat Takeaway.com might be the place for you. We\u2019re a leading global online delivery platform, and our vision is to empower everyday convenience. Whether it\u2019s a Friday-night feast, a post-gym poke bowl, or grabbing some groceries, our tech platform connects tens of millions of customers with hundreds of thousands of restaurant, grocery and convenience partners acros"
+    },
+    {
+      "title": "AI Engineer",
+      "company_listed": "Network Plus",
+      "company_sponsor": "Network Plus Ltd",
+      "match_score": 100,
+      "fit_score": 5,
+      "location": "UK",
+      "salary_min": 0,
+      "salary_max": 56,
+      "contract_type": "permanent",
+      "posted_at": "2026-12-27T17:36:14Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/6022908902?utm_medium=api&utm_source=8d80829b",
+      "query_origin": "ai engineer",
+      "description_excerpt": "AI Engineer Department: IT Employment Type: Permanent Location: Worsley Compensation: GBP 60,000 - GBP 75,000 / year Description We're looking for an AI Engineer to use AI to build business solutions primarily in C# and .NET, with embedded AI where it adds value. You'll turn ideas into working systems that make a measurable difference, and you'll have a real say in how Network Plus uses AI and in "
     },
     {
       "title": "AI Engineer",
@@ -1941,19 +1986,19 @@
       "description_excerpt": "Job Title: Security AI Engineer Duration: 6 months with chance of extension Contract: Outside IR35 Location: Fully remote - UK based We're looking for a Security AI Engineer to join an exciting programme focused on building autonomous security agents and next generation AI-driven security capabilities. Working at the intersection of AI engineering and cyber security, you'll design and develop agen"
     },
     {
-      "title": "Applied AI Engineer",
-      "company_listed": "LanguageLine",
-      "company_sponsor": "Language Line Limited",
-      "match_score": 96,
+      "title": "Data and AI Engineer",
+      "company_listed": "Bank of America",
+      "company_sponsor": "Bank of America, N.A.",
+      "match_score": 100,
       "fit_score": 5,
       "location": "UK",
-      "salary_min": 44424.89,
-      "salary_max": 44424.89,
+      "salary_min": 48636.54,
+      "salary_max": 48636.54,
       "contract_type": null,
-      "posted_at": "2026-12-20T15:09:52Z",
-      "url": "https://www.adzuna.co.uk/jobs/details/6012453369?utm_medium=api&utm_source=8d80829b",
+      "posted_at": "2026-12-26T15:17:27Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/6021940846?utm_medium=api&utm_source=8d80829b",
       "query_origin": "ai engineer",
-      "description_excerpt": "Work in a specialized AI team turning business needs into functional AI solutions through the full development cycle. What you will do Translate business requirements into focused AI solutions Build and test AI applications with rapid feedback cycles Develop reusable components and technical documentation Ensure solutions are secure and meet responsible AI standards What they look for Strong softw"
+      "description_excerpt": "You lead code design for complex data solutions and ETL pipelines. The role requires collaboration with vendors and engineering teams. What you will do Code complex solutions to integrate and transform operational data. Lead story refinement and delivery of technical requirements. Develop test plans and contribute to regression testing suites. Collaborate with UI and production support teams on de"
     },
     {
       "title": "Founding AI Engineer",
@@ -1969,21 +2014,6 @@
       "url": "https://www.adzuna.co.uk/jobs/details/6018518208?utm_medium=api&utm_source=8d80829b",
       "query_origin": "ai engineer",
       "description_excerpt": "Role: Founding Engineer Location: Central London Salary: \u00a3100,000 \u2013 \u00a3150,000  Competitive Equity Early-Stage AI Venture | Groundbreaking Insurance Technology | Shape a Company from Day One We're representing an exciting new AI venture with a bold ambition: to fundamentally change how the global commercial insurance industry operates. With $8.5M in pre-seed funding from leading venture capital inve"
-    },
-    {
-      "title": "Data and AI Engineer",
-      "company_listed": "Bank of America",
-      "company_sponsor": "Bank of America, N.A.",
-      "match_score": 100,
-      "fit_score": 5,
-      "location": "UK",
-      "salary_min": 48636.54,
-      "salary_max": 48636.54,
-      "contract_type": null,
-      "posted_at": "2026-12-26T15:17:27Z",
-      "url": "https://www.adzuna.co.uk/jobs/details/6021940846?utm_medium=api&utm_source=8d80829b",
-      "query_origin": "ai engineer",
-      "description_excerpt": "You lead code design for complex data solutions and ETL pipelines. The role requires collaboration with vendors and engineering teams. What you will do Code complex solutions to integrate and transform operational data. Lead story refinement and delivery of technical requirements. Develop test plans and contribute to regression testing suites. Collaborate with UI and production support teams on de"
     },
     {
       "title": "Forward Deployed AI Engineer",
@@ -2066,12 +2096,12 @@
       "company_sponsor": "Leeds Building Society",
       "match_score": 100,
       "fit_score": 5,
-      "location": "Holbeck, Leeds",
+      "location": "Leeds, West Yorkshire",
       "salary_min": 64999,
       "salary_max": 64999,
-      "contract_type": "contract",
-      "posted_at": "2026-12-25T05:23:57Z",
-      "url": "https://www.adzuna.co.uk/jobs/details/6020419851?utm_medium=api&utm_source=8d80829b",
+      "contract_type": null,
+      "posted_at": "2026-12-24T14:56:26Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/6019999153?utm_medium=api&utm_source=8d80829b",
       "query_origin": "ai engineer",
       "description_excerpt": "We've been helping our members save for their future and buy their own home since 1875. Join us and you'll play a big role in helping us to put home ownership within reach of more people, generation after generation. It's a purpose that drives everything we do. And you can play your part too \u2013 join our Data Strategy team as an AI Engineer and help us build practical, secure and responsible AI solu"
     },
@@ -2081,12 +2111,12 @@
       "company_sponsor": "Leeds Building Society",
       "match_score": 100,
       "fit_score": 5,
-      "location": "Leeds, West Yorkshire",
+      "location": "Holbeck, Leeds",
       "salary_min": 64999,
       "salary_max": 64999,
-      "contract_type": null,
-      "posted_at": "2026-12-24T14:56:26Z",
-      "url": "https://www.adzuna.co.uk/jobs/details/6019999153?utm_medium=api&utm_source=8d80829b",
+      "contract_type": "contract",
+      "posted_at": "2026-12-25T05:23:57Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/6020419851?utm_medium=api&utm_source=8d80829b",
       "query_origin": "ai engineer",
       "description_excerpt": "We've been helping our members save for their future and buy their own home since 1875. Join us and you'll play a big role in helping us to put home ownership within reach of more people, generation after generation. It's a purpose that drives everything we do. And you can play your part too \u2013 join our Data Strategy team as an AI Engineer and help us build practical, secure and responsible AI solu"
     },
@@ -2176,7 +2206,7 @@
       "salary_max": 53873.6,
       "contract_type": null,
       "posted_at": "2026-12-24T10:12:08Z",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6019703801?se=UvHrqu4B8hG9T98GgRMdPQ&utm_medium=api&utm_source=8d80829b&v=76CF637F14DDE2B0C9342DDB09A53C79FF3CBDF7",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6019703801?se=sAjVos4C8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=8d80829b&v=76CF637F14DDE2B0C9342DDB09A53C79FF3CBDF7",
       "query_origin": "ai engineer",
       "description_excerpt": "Job Description Purpose of the role To build and maintain the systems that collect, store, process, and analyse data, such as data pipelines, data warehouses and data lakes to ensure that all data is accurate, accessible, and secure. Accountabilities Build and maintenance of data architectures pipelines that enable the transfer and processing of durable, complete and consistent data. Design and im"
     },
@@ -2286,6 +2316,21 @@
       "description_excerpt": "Our client is a global technology company. Artificial intelligence will be one of humanity's most transformative inventions. At its AI research lab, we are a pioneering AI lab with exceptional interdisciplinary teams focused on advancing AI development to solve complex global challenges and accelerate high-quality product innovation for billions of users. We use our technologies for widespread pub"
     },
     {
+      "title": "Research Engineer, Product",
+      "company_listed": "True Talent Solutions Partners",
+      "company_sponsor": "Partners Group (UK) Ltd.",
+      "match_score": 100,
+      "fit_score": 5,
+      "location": "London, UK",
+      "salary_min": 200000,
+      "salary_max": 400000,
+      "contract_type": null,
+      "posted_at": "2026-12-28T10:21:14Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/6023425629?utm_medium=api&utm_source=8d80829b",
+      "query_origin": "research engineer",
+      "description_excerpt": "About the Role Join an early product team at an AI company, bringing research engineering experience to tools that help organizations adapt models to their work. You will work closely with company leadership to shape ideas, build products, and get them in front of users quickly. What You'll Do Take early product ideas from training code and data pipelines through to user-facing interfaces. Apply s"
+    },
+    {
       "title": "ML Ops Engineer",
       "company_listed": "CMC Markets",
       "company_sponsor": "CMC Markets UK Plc",
@@ -2296,7 +2341,7 @@
       "salary_max": 96191.59,
       "contract_type": null,
       "posted_at": "2026-12-21T15:11:28Z",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6015978767?se=cOnirO4B8hGE75Njz_FK8A&utm_medium=api&utm_source=8d80829b&v=C28F557582EDDF8CFC883EC5A30941E06C52C599",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6015978767?se=WEsBpc4C8hGZYdK6z4Ms1g&utm_medium=api&utm_source=8d80829b&v=C28F557582EDDF8CFC883EC5A30941E06C52C599",
       "query_origin": "research engineer",
       "description_excerpt": "ML Ops Engineer Build the systems that make machine learning reliable in production. CMC Markets is looking for an ML Ops Engineer to help turn machine learning models into reliable, scalable production services. This is a hands-on engineering role focused on the systems around machine learning: deployment, automation, monitoring and operational controls. You\u2019ll work with research engineers, softw"
     },
@@ -2521,7 +2566,7 @@
       "salary_max": 185380,
       "contract_type": "contract",
       "posted_at": "2026-12-22T11:51:01Z",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6017071194?se=5J_mpu4B8hGE75Njz_FK8A&utm_medium=api&utm_source=8d80829b&v=9FC459A17535157A13D2A7EFD2FCA6A2B756E36D",
+      "url": "https://www.adzuna.co.uk/jobs/details/6017071194?utm_medium=api&utm_source=8d80829b",
       "query_origin": "machine learning engineer",
       "description_excerpt": "Cloud Software Engineer London | Inside IR35 | 12 months This is an opportunity to join a highly innovative engineering team delivering cloud-native software and AI-powered applications that support cutting-edge research and development. You'll work on products that combine modern software engineering, cloud technologies, and emerging AI capabilities, contributing to solutions with real-world impa"
     },
@@ -2566,7 +2611,7 @@
       "salary_max": 70000,
       "contract_type": null,
       "posted_at": "2026-12-21T15:11:35Z",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6015979128?se=5J_mpu4B8hGE75Njz_FK8A&utm_medium=api&utm_source=8d80829b&v=A4D8BA3A2AF7F5711C15CFF84E32E9939BFBF268",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6015979128?se=HNSmns4C8hGZYdK6z4Ms1g&utm_medium=api&utm_source=8d80829b&v=A4D8BA3A2AF7F5711C15CFF84E32E9939BFBF268",
       "query_origin": "machine learning engineer",
       "description_excerpt": "Build data pipelines that help predict disease, improve animal welfare and change how technology is used in global food production. Data Engineer - AI & Automation \u00a350,000-\u00a370,000 depending on experience Fully remote UK | Optional Ringwood office How do you turn vast amounts of agricultural data into meaningful insights that allow farmers to intervene before problems occur? That's the challenge yo"
     },
@@ -2581,7 +2626,7 @@
       "salary_max": 55000,
       "contract_type": null,
       "posted_at": "2026-12-21T17:36:47Z",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6016092721?se=5J_mpu4B8hGE75Njz_FK8A&utm_medium=api&utm_source=8d80829b&v=1D94DC6D6CDCB0AF7BC1837FB5DC31DC4D11A860",
+      "url": "https://www.adzuna.co.uk/jobs/details/6016092721?utm_medium=api&utm_source=8d80829b",
       "query_origin": "machine learning engineer",
       "description_excerpt": "Data Engineer London | Hybrid (3 days in office) | Up to \u00a355,000 No sponsorship offered A fantastic opportunity for a Data Engineer to join a well-established, data-driven organisation undergoing significant transformation. This role offers the chance to build and improve core data infrastructure from the ground up, work closely with senior business leaders, and contribute to AI-focused initiative"
     },
@@ -2611,7 +2656,7 @@
       "salary_max": 55000,
       "contract_type": null,
       "posted_at": "2026-12-21T15:11:34Z",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6015979066?se=SBWep-4B8hGA29YnOt3neg&utm_medium=api&utm_source=8d80829b&v=682AF49D71656935A08FEF7DB14E3BDA1DC02F93",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6015979066?se=ELZIn84C8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=8d80829b&v=682AF49D71656935A08FEF7DB14E3BDA1DC02F93",
       "query_origin": "machine learning engineer",
       "description_excerpt": "The Wissen team continues to expand its footprint in the USA, Canada, UK, Australia, and India. More openings to come as we continue to grow the team! Please read below for a brilliant career opportunity. Seeking a Java Developer with 3-7 years' experience to join our London engineering team. Strong hands-on experience in Java, Spring Boot, Microservices, and Cloud technologies is required. Design"
     },
@@ -2623,27 +2668,12 @@
       "fit_score": 1,
       "location": "UK",
       "salary_min": 0,
-      "salary_max": 63,
+      "salary_max": 5,
       "contract_type": "contract",
       "posted_at": "2026-12-23T17:41:23Z",
       "url": "https://www.adzuna.co.uk/jobs/details/6018637223?utm_medium=api&utm_source=8d80829b",
       "query_origin": "data scientist",
       "description_excerpt": "LET'S CUT STRAIGHT TO IT At Severn Trent, we believe everyone deserves more. More care for the environment, more sustainable initiatives, and more support for the communities we serve. That's why we're on a mission to deliver bigger and better things, and we need passionate graduates like you to help us achieve our goals. Our people and culture are the heart of our success. We're proud to be in th"
-    },
-    {
-      "title": "Research Assistant (Engineering Data Science)",
-      "company_listed": "Edinburgh Napier University",
-      "company_sponsor": "Edinburgh Napier University",
-      "match_score": 100,
-      "fit_score": 1,
-      "location": "UK",
-      "salary_min": 0,
-      "salary_max": 6551,
-      "contract_type": "contract",
-      "posted_at": "2026-12-22T17:48:42Z",
-      "url": "https://www.adzuna.co.uk/jobs/details/6017355981?utm_medium=api&utm_source=8d80829b",
-      "query_origin": "data scientist",
-      "description_excerpt": "Edinburgh Napier University is proud to be the 1 modern university in Scotland (Times Higher Education World University Rankings 2025) and the leading university in Edinburgh for student satisfaction for five years in a row (National Student Survey 2020-2024). We are also recognised as the top Scottish modern university for research power and impact (Research Excellence Framework 2021). Research A"
     },
     {
       "title": "Data Science & Software Engineer Summer Placement",
@@ -2683,27 +2713,12 @@
       "fit_score": 1,
       "location": "UK",
       "salary_min": 0,
-      "salary_max": 59,
+      "salary_max": 5,
       "contract_type": "permanent",
       "posted_at": "2026-12-25T17:39:30Z",
       "url": "https://www.adzuna.co.uk/jobs/details/6021044121?utm_medium=api&utm_source=8d80829b",
       "query_origin": "data scientist",
       "description_excerpt": "Analyst (Reoffending Predictors) Location: National* Closing Date: 11th January 2026 Interviews: Week commencing 25th January 2027 Grade: HEO (MoJ candidates who are on a specialist grade, will be able to retain this grade on lateral transfer) Salary: National: \u00a336,572 - \u00a339,172 London: \u00a341,414 - \u00a344,359 Working pattern : Full-time, Part-time, Flexible working Contract Type: Permanent Number of va"
-    },
-    {
-      "title": "Data Analyst",
-      "company_listed": "Education First",
-      "company_sponsor": "Education Incorporated Ltd.",
-      "match_score": 100,
-      "fit_score": 1,
-      "location": "London, UK",
-      "salary_min": 41706.51,
-      "salary_max": 41706.51,
-      "contract_type": null,
-      "posted_at": "2026-12-22T10:06:41Z",
-      "url": "https://www.adzuna.co.uk/jobs/details/6016932518?utm_medium=api&utm_source=8d80829b",
-      "query_origin": "data scientist",
-      "description_excerpt": "Description Job Title: Data Analyst (Data Science Pathway) Department : Digital Location: London, Chelsea office (hybrid \u2013 4 days per week in the office) Reports To: Senior Director, Impact & Reporting Hiring Manager(s): Lorena Leston & Chris Leighton-Davies The Opportunity Hult International Business School is seeking a Data Analyst to join the Digital team based in London, UK. The post-holder wi"
     },
     {
       "title": "Health Sciences Expert AI Data Trainer (Fluent in Chinese)",
@@ -2719,6 +2734,21 @@
       "url": "https://www.adzuna.co.uk/jobs/details/6017010396?utm_medium=api&utm_source=8d80829b",
       "query_origin": "data scientist",
       "description_excerpt": "Are you an expert in Health Sciences? Join the team powering the next generation of AI language models. Large-scale language models are no longer just clever chatbots\u0097they're becoming powerful engines for mathematical and scientific discovery. With the right training data, tomorrow's AI could: Democratize access to world-class education Stay current on leading-edge research Automate routine calcul"
+    },
+    {
+      "title": "Data Analyst",
+      "company_listed": "Education First",
+      "company_sponsor": "Education Incorporated Ltd.",
+      "match_score": 100,
+      "fit_score": 1,
+      "location": "London, UK",
+      "salary_min": 41706.51,
+      "salary_max": 41706.51,
+      "contract_type": null,
+      "posted_at": "2026-12-22T10:06:41Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/6016932518?utm_medium=api&utm_source=8d80829b",
+      "query_origin": "data scientist",
+      "description_excerpt": "Description Job Title: Data Analyst (Data Science Pathway) Department : Digital Location: London, Chelsea office (hybrid \u2013 4 days per week in the office) Reports To: Senior Director, Impact & Reporting Hiring Manager(s): Lorena Leston & Chris Leighton-Davies The Opportunity Hult International Business School is seeking a Data Analyst to join the Digital team based in London, UK. The post-holder wi"
     },
     {
       "title": "AI Platform Engineer",
@@ -2791,7 +2821,7 @@
       "salary_max": 75000,
       "contract_type": null,
       "posted_at": "2026-12-21T19:27:51Z",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6016182388?se=XPyZq-4B8hG9T98GgRMdPQ&utm_medium=api&utm_source=8d80829b&v=F77B1FB7035B2DA1A9C36302986E2F5AE74DED73",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6016182388?se=EPWCo84C8hGZYdK6z4Ms1g&utm_medium=api&utm_source=8d80829b&v=F77B1FB7035B2DA1A9C36302986E2F5AE74DED73",
       "query_origin": "ai engineer",
       "description_excerpt": "Location: ONSITE - (Bath or other Wiltshire /S.West Offices) \u2013 occasional travel to other offices required An exciting opportunity has arisen for an AI Automation Engineer to join a forward-thinking, award-winning law firm, driving innovation through the development and implementation of practical AI and automation solutions. This is a hands-on technical role focused on improving business processe"
     },
@@ -2946,6 +2976,21 @@
       "description_excerpt": "A motivated person who is technically curious and keen about software development and AI applications. What you will do Collaborate with teams to identify AI opportunities across portfolio companies. Design, develop, test and improve AI-powered applications and tools. Build and experiment with LLMs, APIs, RAG architectures and AI agents. Support integration of AI capabilities into existing softwar"
     },
     {
+      "title": "Agentic/AI Software Engineer",
+      "company_listed": "Comcast India Engineering Center I, LLP",
+      "company_sponsor": "ENGINEERING TECH LIMITED",
+      "match_score": 100,
+      "fit_score": 1,
+      "location": "UK",
+      "salary_min": 56454.25,
+      "salary_max": 56454.25,
+      "contract_type": null,
+      "posted_at": "2026-12-27T15:13:24Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/6022838919?utm_medium=api&utm_source=8d80829b",
+      "query_origin": "ai engineer",
+      "description_excerpt": "The ideal candidate is a hands-on engineer who connects engineering performance with financial outcomes. What you will do Build software and dashboards that measure cloud spend and infrastructure utilization. Analyze workloads to identify cost anomalies and inefficient resource use. Implement AI solutions to automate operational work and improve forecasting. Create reliable integrations between en"
+    },
+    {
       "title": "AI Solutions Engineer, AI Consultant, Microsoft Copilot Studio, London",
       "company_listed": "Carrington Recruitment Solutions",
       "company_sponsor": "AI Recruitment Technologies Limited",
@@ -2974,6 +3019,51 @@
       "url": "https://www.adzuna.co.uk/jobs/details/6021257272?utm_medium=api&utm_source=8d80829b",
       "query_origin": "ai engineer",
       "description_excerpt": "AI Solutions Engineer, AI Consultant, Microsoft Copilot Studio, Power Platform, Agentic AI, Senior Low Code Engineer, Law Firm, London Hybrid AI Solutions Engineer / AI Consultant / is required to join a highly respected global professional services organisation based in Central London. This is a permanent opportunity offering hybrid working, with an expectation of approximately three days per wee"
+    },
+    {
+      "title": "AI Solutions Engineer, AI Consultant, Microsoft Copilot Studio, London",
+      "company_listed": "Carrington Recruitment Solutions Limited",
+      "company_sponsor": "AI Recruitment Technologies Limited",
+      "match_score": 88,
+      "fit_score": 1,
+      "location": "Bishopsgate, Central London",
+      "salary_min": 110000,
+      "salary_max": 110000,
+      "contract_type": "contract",
+      "posted_at": "2026-12-28T08:23:13Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/6023313516?utm_medium=api&utm_source=8d80829b",
+      "query_origin": "ai engineer",
+      "description_excerpt": "AI Solutions Engineer, AI Consultant, Microsoft Copilot Studio, Power Platform, Agentic AI, Senior Low Code Engineer, Law Firm, London Hybrid AI Solutions Engineer / AI Consultant / is required to join a highly respected global professional services organisation based in Central London. This is a permanent opportunity offering hybrid working, with an expectation of approximately three days per wee"
+    },
+    {
+      "title": "AI Solutions Engineer \u2013 Retail Technology",
+      "company_listed": "Adria Solutions",
+      "company_sponsor": "Adria News Network Sales UK Ltd ",
+      "match_score": 100,
+      "fit_score": 1,
+      "location": "Manchester, Greater Manchester",
+      "salary_min": 60000,
+      "salary_max": 95000,
+      "contract_type": null,
+      "posted_at": "2026-12-21T19:27:51Z",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6016182396?se=EPWCo84C8hGZYdK6z4Ms1g&utm_medium=api&utm_source=8d80829b&v=1C51A38AE8018C161BAA6877B367A671673BE895",
+      "query_origin": "ai engineer",
+      "description_excerpt": "AI Solutions Engineer \u2013 Retail Technology Adria Solutions is recruiting an AI Solutions Engineer for a software business serving the retail sector. Combining business analysis, customer engagement and hands-on AI coding, this role will suit someone who can understand a customer\u2019s challenge, turn it into clear product requirements and build a working prototype to demonstrate the solution. The Role "
+    },
+    {
+      "title": "AI Solutions Engineer \u2013 Retail Technology",
+      "company_listed": "Adria Solutions Ltd",
+      "company_sponsor": "Adria News Network Sales UK Ltd ",
+      "match_score": 100,
+      "fit_score": 1,
+      "location": "Rusholme, Manchester",
+      "salary_min": 60000,
+      "salary_max": 95000,
+      "contract_type": null,
+      "posted_at": "2026-12-21T20:59:49Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/6016256320?utm_medium=api&utm_source=8d80829b",
+      "query_origin": "ai engineer",
+      "description_excerpt": "AI Solutions Engineer \u2013 Retail Technology Adria Solutions is recruiting an AI Solutions Engineer for a software business serving the retail sector. Combining business analysis, customer engagement and hands-on AI coding, this role will suit someone who can understand a customer\u2019s challenge, turn it into clear product requirements and build a working prototype to demonstrate the solution. The Role "
     },
     {
       "title": "Sr Software Engineer - Android",
@@ -3028,7 +3118,7 @@
       "fit_score": 1,
       "location": "UK",
       "salary_min": 0,
-      "salary_max": 62751,
+      "salary_max": 60,
       "contract_type": null,
       "posted_at": "2026-12-26T17:36:04Z",
       "url": "https://www.adzuna.co.uk/jobs/details/6022030899?utm_medium=api&utm_source=8d80829b",
@@ -3111,6 +3201,21 @@
       "description_excerpt": "Software Engineer IV Data Collection and Engineering Reality Labs Research at Meta brings together a world-class team of researchers, developers, and engineers to create the future of virtual and augmented reality, which together will become as universal and essential as smartphones and personal computers are today. In particular, the Reality Labs Research Audio team is focused on two goals; creat"
     },
     {
+      "title": "Experienced Vulnerability Researcher",
+      "company_listed": "Hackajob Ltd",
+      "company_sponsor": "HACKAJOB LTD",
+      "match_score": 100,
+      "fit_score": 1,
+      "location": "Cheltenham Trade Park, Cheltenham",
+      "salary_min": 64051.82,
+      "salary_max": 64051.82,
+      "contract_type": "contract",
+      "posted_at": "2026-12-23T10:51:33Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/6018174600?utm_medium=api&utm_source=8d80829b",
+      "query_origin": "research engineer",
+      "description_excerpt": "Our client is a cyber security company. Working for our client as a vulnerability researcher will see you join a world-class team of developers and vulnerability researchers whose mission is to deliver bespoke products and research into the most interesting cyber security clients in the UK. Our client is looking for candidates with a bug hunting, ethical hacking or reverse engineering background t"
+    },
+    {
       "title": "Research Technician - Lung Pharmacome",
       "company_listed": "University of Leicester",
       "company_sponsor": "University of Leicester",
@@ -3118,7 +3223,7 @@
       "fit_score": 1,
       "location": "UK",
       "salary_min": 0,
-      "salary_max": 559,
+      "salary_max": 599,
       "contract_type": null,
       "posted_at": "2026-12-26T17:35:56Z",
       "url": "https://www.adzuna.co.uk/jobs/details/6022029658?utm_medium=api&utm_source=8d80829b",
@@ -3139,21 +3244,6 @@
       "url": "https://www.adzuna.co.uk/jobs/details/6019949510?utm_medium=api&utm_source=8d80829b",
       "query_origin": "research engineer",
       "description_excerpt": "Salary: \u00a390,000 - 120,000 per year Requirements: Strong software engineering fundamentals Experience using AI tools to build and deliver production software Ability to spot, troubleshoot, and fix issues generated by AI-assisted development Broad technical exposure across languages, frameworks, and cloud technologies Strong problem-solving ability and intellectual curiosity Excellent academic backg"
-    },
-    {
-      "title": "Quantitative Analyst - Prediction Markets",
-      "company_listed": "Moreton Capital Partners",
-      "company_sponsor": "Capital Tech Limited",
-      "match_score": 100,
-      "fit_score": 1,
-      "location": "UK",
-      "salary_min": 68123.01,
-      "salary_max": 68123.01,
-      "contract_type": null,
-      "posted_at": "2026-12-22T21:10:34Z",
-      "url": "https://www.adzuna.co.uk/jobs/details/6017475909?utm_medium=api&utm_source=8d80829b",
-      "query_origin": "research engineer",
-      "description_excerpt": "Quantitative Analyst \u2014 Prediction Markets About Moreton Capital Partners Moreton Capital Partners (MCP) is a CFTC regulated systematic, technology-first investment manager trading across commodities, alternative markets, and emerging data-rich asset classes. We combine quantitative modelling, agentic AI, and deep domain expertise to build strategies with durable, uncorrelated alpha. We are buildin"
     },
     {
       "title": "Test Engineer",
@@ -3201,6 +3291,21 @@
       "description_excerpt": "Salary circa \u00a348,000 | Flexitime | Midday Finish Fridays | Enhanced Employer Pension A Test Engineer opportunity has arisen within a well-established engineering and manufacturing business developing specialist machinery for customers across a range of sectors. Working within a dedicated development cell, you'll build and test prototype machinery incorporating mechanical, hydraulic and pneumatic s"
     },
     {
+      "title": "Quantitative Analyst - Prediction Markets",
+      "company_listed": "Moreton Capital Partners",
+      "company_sponsor": "Capital Tech Limited",
+      "match_score": 100,
+      "fit_score": 1,
+      "location": "UK",
+      "salary_min": 68123.01,
+      "salary_max": 68123.01,
+      "contract_type": null,
+      "posted_at": "2026-12-22T21:10:34Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/6017475909?utm_medium=api&utm_source=8d80829b",
+      "query_origin": "research engineer",
+      "description_excerpt": "Quantitative Analyst \u2014 Prediction Markets About Moreton Capital Partners Moreton Capital Partners (MCP) is a CFTC regulated systematic, technology-first investment manager trading across commodities, alternative markets, and emerging data-rich asset classes. We combine quantitative modelling, agentic AI, and deep domain expertise to build strategies with durable, uncorrelated alpha. We are buildin"
+    },
+    {
       "title": "Talent Acquisition Programs and Data Partner",
       "company_listed": "Cohere",
       "company_sponsor": "Cohere UK Ltd",
@@ -3221,27 +3326,12 @@
       "company_sponsor": "HACKAJOB LTD",
       "match_score": 100,
       "fit_score": 1,
-      "location": "Cheltenham Trade Park, Cheltenham",
-      "salary_min": 64051.82,
-      "salary_max": 64051.82,
+      "location": "East Harnham, Salisbury",
+      "salary_min": 65600.28,
+      "salary_max": 65600.28,
       "contract_type": "contract",
-      "posted_at": "2026-12-23T10:51:33Z",
-      "url": "https://www.adzuna.co.uk/jobs/details/6018174600?utm_medium=api&utm_source=8d80829b",
-      "query_origin": "research engineer",
-      "description_excerpt": "Our client is a cyber security company. Working for our client as a vulnerability researcher will see you join a world-class team of developers and vulnerability researchers whose mission is to deliver bespoke products and research into the most interesting cyber security clients in the UK. Our client is looking for candidates with a bug hunting, ethical hacking or reverse engineering background t"
-    },
-    {
-      "title": "Experienced Vulnerability Researcher",
-      "company_listed": "Hackajob Ltd",
-      "company_sponsor": "HACKAJOB LTD",
-      "match_score": 100,
-      "fit_score": 1,
-      "location": "Cheltenham, Gloucestershire",
-      "salary_min": 61603.96,
-      "salary_max": 61603.96,
-      "contract_type": "contract",
-      "posted_at": "2026-12-23T14:50:14Z",
-      "url": "https://www.adzuna.co.uk/jobs/details/6018497375?utm_medium=api&utm_source=8d80829b",
+      "posted_at": "2026-12-23T10:51:34Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/6018174682?utm_medium=api&utm_source=8d80829b",
       "query_origin": "research engineer",
       "description_excerpt": "Our client is a cyber security company. Working for our client as a vulnerability researcher will see you join a world-class team of developers and vulnerability researchers whose mission is to deliver bespoke products and research into the most interesting cyber security clients in the UK. Our client is looking for candidates with a bug hunting, ethical hacking or reverse engineering background t"
     },
@@ -3266,12 +3356,12 @@
       "company_sponsor": "HACKAJOB LTD",
       "match_score": 100,
       "fit_score": 1,
-      "location": "East Harnham, Salisbury",
-      "salary_min": 65600.28,
-      "salary_max": 65600.28,
+      "location": "Cheltenham, Gloucestershire",
+      "salary_min": 61603.96,
+      "salary_max": 61603.96,
       "contract_type": "contract",
-      "posted_at": "2026-12-23T10:51:34Z",
-      "url": "https://www.adzuna.co.uk/jobs/details/6018174682?utm_medium=api&utm_source=8d80829b",
+      "posted_at": "2026-12-23T14:50:14Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/6018497375?utm_medium=api&utm_source=8d80829b",
       "query_origin": "research engineer",
       "description_excerpt": "Our client is a cyber security company. Working for our client as a vulnerability researcher will see you join a world-class team of developers and vulnerability researchers whose mission is to deliver bespoke products and research into the most interesting cyber security clients in the UK. Our client is looking for candidates with a bug hunting, ethical hacking or reverse engineering background t"
     },
@@ -3306,19 +3396,19 @@
       "description_excerpt": "We are looking for an experienced Manufacturing Engineer to join our team at Space Park Leicester, supporting the manufacture of specialist equipment and components for research and commercial projects. You will use conventional and CNC manufacturing techniques to produce, modify and repair precision components, including low-volume prototypes and flight hardware. Working closely with engineers, r"
     },
     {
-      "title": "Marie Sklodowska-Curie Doctoral Researcher in Spinal Ligament Biomechanics (EDI-MSK)",
-      "company_listed": "University of Leeds",
-      "company_sponsor": "University of Leeds (Human Resources)",
+      "title": "AI-Native Software Engineer",
+      "company_listed": "Pure Resourcing Solutions Limited",
+      "company_sponsor": "SA RESOURCING LTD",
       "match_score": 100,
       "fit_score": 1,
-      "location": "UK",
-      "salary_min": 0,
-      "salary_max": 56,
+      "location": "Pampisford, Cambridge",
+      "salary_min": 90000,
+      "salary_max": 120000,
       "contract_type": null,
-      "posted_at": "2026-12-22T17:48:42Z",
-      "url": "https://www.adzuna.co.uk/jobs/details/6017355919?utm_medium=api&utm_source=8d80829b",
+      "posted_at": "2026-12-23T15:06:31Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/6018524716?utm_medium=api&utm_source=8d80829b",
       "query_origin": "research engineer",
-      "description_excerpt": "Help shape the future of musculoskeletal healthcare through more inclusive, personalised and innovative modelling. Are you aspiring to become an excellent researcher in computational and experimental methods related to spine biomechanics? Are you interested in technological development and cutting-edge research in musculoskeletal engineering? Do you want to start a PhD in Medical Engineering? Join"
+      "description_excerpt": "Cambridge (Hybrid) | \u00a390,000 - \u00a3120,000  Share Options Help Build the Future of Software Development We're partnering with an ambitious AI company that's rethinking how software gets built. They're looking for an AI-Native Software Engineer to join a growing team developing cutting-edge cloud and AI products. This isn't a traditional engineering role. We're looking for someone who combines strong "
     },
     {
       "title": "MSCA Doctoral Candidate in Creative Approaches to Inclusive Musculoskeletal Health Research (EDI-MSK)",
@@ -3351,51 +3441,6 @@
       "description_excerpt": "Electrical Designer (Power Electronics / Capacitors) \u00a350,000 - \u00a360,000  Bonus  24 Days Holiday  Training  Progression  Company Benefits Norwich Are you an Electrical Design Engineer with experience in power electronics or electrical component design, looking to join a leading UK manufacturer working on bespoke engineering projects for internationally recognised customers? This established UK manuf"
     },
     {
-      "title": "AI-Native Software Engineer",
-      "company_listed": "Pure Resourcing Solutions Limited",
-      "company_sponsor": "SA RESOURCING LTD",
-      "match_score": 100,
-      "fit_score": 1,
-      "location": "Pampisford, Cambridge",
-      "salary_min": 90000,
-      "salary_max": 120000,
-      "contract_type": null,
-      "posted_at": "2026-12-23T15:06:31Z",
-      "url": "https://www.adzuna.co.uk/jobs/details/6018524716?utm_medium=api&utm_source=8d80829b",
-      "query_origin": "research engineer",
-      "description_excerpt": "Cambridge (Hybrid) | \u00a390,000 - \u00a3120,000  Share Options Help Build the Future of Software Development We're partnering with an ambitious AI company that's rethinking how software gets built. They're looking for an AI-Native Software Engineer to join a growing team developing cutting-edge cloud and AI products. This isn't a traditional engineering role. We're looking for someone who combines strong "
-    },
-    {
-      "title": "Marie Sklodowska-Curie Doctoral Researcher in Cartilage Biomechanics (EDI-MSK)",
-      "company_listed": "University of Leeds",
-      "company_sponsor": "University of Leeds (Human Resources)",
-      "match_score": 100,
-      "fit_score": 1,
-      "location": "UK",
-      "salary_min": 0,
-      "salary_max": 5,
-      "contract_type": null,
-      "posted_at": "2026-12-22T17:48:42Z",
-      "url": "https://www.adzuna.co.uk/jobs/details/6017355926?utm_medium=api&utm_source=8d80829b",
-      "query_origin": "research engineer",
-      "description_excerpt": "Help shape the future of musculoskeletal healthcare through more inclusive, personalised and innovative modelling. Are you aspiring to become an excellent researcher in computational and experimental methods related to cartilage biomechanics? Are you interested in technological development and cutting-edge research in musculoskeletal engineering? Do you want to start a PhD in Medical Engineering? "
-    },
-    {
-      "title": "Marie Sklodowska-Curie Doctoral Researcher in in ACL Graft Biomechanics/Tissue Engineering (EDI-MSK)",
-      "company_listed": "University of Leeds",
-      "company_sponsor": "University of Leeds (Human Resources)",
-      "match_score": 100,
-      "fit_score": 1,
-      "location": "UK",
-      "salary_min": 0,
-      "salary_max": 63,
-      "contract_type": null,
-      "posted_at": "2026-12-22T17:48:42Z",
-      "url": "https://www.adzuna.co.uk/jobs/details/6017355947?utm_medium=api&utm_source=8d80829b",
-      "query_origin": "research engineer",
-      "description_excerpt": "Help shape the future of musculoskeletal healthcare through more inclusive, personalised and innovative modelling. Are you aspiring to become an excellent researcher in the development of next generation ligament replacement grafts? Are you interested in technological development and cutting-edge research in musculoskeletal engineering? Do you want to start a PhD in Medical Engineering? Join EDI-M"
-    },
-    {
       "title": "App Product Designer - Go.Compare",
       "company_listed": "Future Publishing",
       "company_sponsor": "Future PLC",
@@ -3411,6 +3456,21 @@
       "description_excerpt": "Who we are We create trusted, expert content that helps millions of people discover more about the things they love, need and care about. From technology, gaming and entertainment to fashion, lifestyle, sport, finance and beyond, our specialist brands connect people with their passions every day. Across websites, magazines, newsletters, social channels and events, we bring expert content to audien"
     },
     {
+      "title": "Electrical Designer (Capacitors / Power Electronics)",
+      "company_listed": "Ernest Gordon Recruitment",
+      "company_sponsor": "AI Recruitment Technologies Limited",
+      "match_score": 88,
+      "fit_score": 1,
+      "location": "West Pottergate, Norwich",
+      "salary_min": 60000,
+      "salary_max": 60000,
+      "contract_type": "contract",
+      "posted_at": "2026-12-22T22:44:54Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/6017554003?utm_medium=api&utm_source=8d80829b",
+      "query_origin": "research engineer",
+      "description_excerpt": "Electrical Designer (Power Electronics / Capacitors) \u00a350,000 - \u00a360,000  Bonus  24 Days Holiday  Training  Progression  Company Benefits Norwich Are you an Electrical Design Engineer with experience in power electronics or electrical component design, looking to join a leading UK manufacturer working on bespoke engineering projects for internationally recognised customers? This established UK manuf"
+    },
+    {
       "title": "RIBA Part II Architectural Assistant",
       "company_listed": "Ellison Institute of Technology",
       "company_sponsor": "Ellison Institute of Technology, Oxford Limited",
@@ -3424,36 +3484,6 @@
       "url": "https://www.adzuna.co.uk/jobs/details/6018535349?utm_medium=api&utm_source=8d80829b",
       "query_origin": "research engineer",
       "description_excerpt": "Join us at EIT: At the Ellison Institute of Technology (EIT), we\u2019re on a mission to translate scientific discovery into real world impact. We bring together visionary scientists, technologists, engineers, researchers, educators and innovators to tackle humanity\u2019s greatest challenges in four transformative areas: Health, Medical Science & Generative Biology Food Security & Sustainable Agriculture C"
-    },
-    {
-      "title": "Research Assistant - Automated Language Teaching and Assessment (Fixed Term)",
-      "company_listed": "University of Cambridge",
-      "company_sponsor": "Clare Hall, University of Cambridge",
-      "match_score": 100,
-      "fit_score": 1,
-      "location": "UK",
-      "salary_min": 0,
-      "salary_max": 62958,
-      "contract_type": "contract",
-      "posted_at": "2026-12-26T17:35:51Z",
-      "url": "https://www.adzuna.co.uk/jobs/details/6022028491?utm_medium=api&utm_source=8d80829b",
-      "query_origin": "research engineer",
-      "description_excerpt": "Fixed-term: The funds for this post are available for 8 months. The Cambridge Institute for Automated Language Teaching and Assessment (ALTA) is seeking to recruit a Research Assistant to join their strong team of researchers in the Department of Computer Science and Technology. The ALTA institute brings together researchers from Computer Science, Engineering, and across the University to investig"
-    },
-    {
-      "title": "Software Engineering Placement Student",
-      "company_listed": "Andor Technology",
-      "company_sponsor": "Andor Technology",
-      "match_score": 100,
-      "fit_score": 1,
-      "location": "Belfast, Northern Ireland",
-      "salary_min": 28149.72,
-      "salary_max": 28149.72,
-      "contract_type": "contract",
-      "posted_at": "2026-12-22T02:10:07Z",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6016479334?se=YGlYru4B8hGhycA5x7vaGQ&utm_medium=api&utm_source=8d80829b&v=063D0AFBB8B81F06E06B1633A9C61EBED9D3F47F",
-      "query_origin": "research engineer",
-      "description_excerpt": "Date: 21 Dec 2026 Location: Belfast, GB Job Function: Technical Business Unit: Andor Technology Software Engineering- Undergraduate Placement Start date: 6 September 2027 | Duration: 12 months | Location: Belfast headquarters (full-time, on-site) Put what you're learning at university into practice at Oxford Instruments Andor. We develop imaging and measurement tools that help scientists and engin"
     },
     {
       "title": "Exploit Developer",
@@ -3486,36 +3516,6 @@
       "description_excerpt": "Buyer \u2013 Mechanical Components Oxford Instruments | High Wycombe, Buckinghamshire Join us and help shape the future of scientific innovation At Oxford Instruments, we develop and manufacture high-performance scientific instruments and technologies that enable our customers to push the boundaries of research, innovation and discovery. From advanced materials analysis and electron microscopy to techn"
     },
     {
-      "title": "Mechanical Engineering Placement Student",
-      "company_listed": "Andor Technology",
-      "company_sponsor": "Andor Technology",
-      "match_score": 100,
-      "fit_score": 1,
-      "location": "Belfast, Northern Ireland",
-      "salary_min": 32078.41,
-      "salary_max": 32078.41,
-      "contract_type": "contract",
-      "posted_at": "2026-12-22T02:10:07Z",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6016479322?se=YGlYru4B8hGhycA5x7vaGQ&utm_medium=api&utm_source=8d80829b&v=193FFD0434FAD48C3EC4D61E287E3305BD9848FB",
-      "query_origin": "research engineer",
-      "description_excerpt": "Date: 21 Dec 2026 Location: Belfast, GB Job Function: Technical Business Unit: Andor Technology Mechanical Engineering- Undergraduate Placement Start date: 6 September 2027 | Duration: 12 months | Location: Belfast headquarters (full-time, on-site) Put what you're learning at university into practice at Oxford Instruments Andor. We develop imaging and measurement tools that help scientists and eng"
-    },
-    {
-      "title": "Electrical Designer (Capacitors / Power Electronics)",
-      "company_listed": "Ernest Gordon Recruitment",
-      "company_sponsor": "AI Recruitment Technologies Limited",
-      "match_score": 88,
-      "fit_score": 1,
-      "location": "West Pottergate, Norwich",
-      "salary_min": 60000,
-      "salary_max": 60000,
-      "contract_type": "contract",
-      "posted_at": "2026-12-22T22:44:54Z",
-      "url": "https://www.adzuna.co.uk/jobs/details/6017554003?utm_medium=api&utm_source=8d80829b",
-      "query_origin": "research engineer",
-      "description_excerpt": "Electrical Designer (Power Electronics / Capacitors) \u00a350,000 - \u00a360,000  Bonus  24 Days Holiday  Training  Progression  Company Benefits Norwich Are you an Electrical Design Engineer with experience in power electronics or electrical component design, looking to join a leading UK manufacturer working on bespoke engineering projects for internationally recognised customers? This established UK manuf"
-    },
-    {
       "title": "HR Coordinator",
       "company_listed": "Ellison Institute of Technology",
       "company_sponsor": "Ellison Institute of Technology, Oxford Limited",
@@ -3546,21 +3546,6 @@
       "description_excerpt": "At Tata Technologies we make product development dreams a reality by designing, engineering and validating the products of tomorrow for the world's leading manufacturers. Due to our continued growth we are now recruiting for an Industrial Engineer to be based at our site, in Wolverhampton. Our Engineering Research and Development department (ER&D) is a fast-growing function within Tata Technologie"
     },
     {
-      "title": "Expression of Interest- Red Team",
-      "company_listed": "AI Security Institute",
-      "company_sponsor": "AI Tech Ltd",
-      "match_score": 100,
-      "fit_score": 1,
-      "location": "London, UK",
-      "salary_min": 65000,
-      "salary_max": 145000,
-      "contract_type": null,
-      "posted_at": "2026-12-20T10:18:26Z",
-      "url": "https://www.adzuna.co.uk/jobs/details/6012175369?utm_medium=api&utm_source=8d80829b",
-      "query_origin": "research engineer",
-      "description_excerpt": "About the AI Security Institute The AI Security Institute is the world's largest and best-funded team dedicated to understanding advanced AI risks and translating that knowledge into action. We\u2019re in the heart of the UK government with direct lines to No. 10 (the Prime Minister's office), and we work with frontier developers and governments globally. We\u2019re here because governments are critical for"
-    },
-    {
       "title": "App Product Designer - Go.Compare",
       "company_listed": "Future Publishing",
       "company_sponsor": "Future PLC",
@@ -3568,7 +3553,7 @@
       "fit_score": 1,
       "location": "UK",
       "salary_min": 0,
-      "salary_max": 602,
+      "salary_max": 5,
       "contract_type": null,
       "posted_at": "2026-12-25T17:39:30Z",
       "url": "https://www.adzuna.co.uk/jobs/details/6021043992?utm_medium=api&utm_source=8d80829b",
@@ -3604,6 +3589,51 @@
       "url": "https://www.adzuna.co.uk/jobs/details/6018106399?utm_medium=api&utm_source=8d80829b",
       "query_origin": "research engineer",
       "description_excerpt": "Description What You\u2019ll Do Join a fun and flexible workplace where you\u2019ll enhance your skills and build a solid professional foundation. As an Account Cloud Engineer Intern you will: Research public sector use cases and cloud technologies, and summarise your findings to help the team design solutions and prepare for customer discussions. Help design, build and test prototypes and proofs of concept"
+    },
+    {
+      "title": "PED Attribute Engineer",
+      "company_listed": "Tata Technologies Europe Ltd",
+      "company_sponsor": "Tata Technologies Europe Limited",
+      "match_score": 100,
+      "fit_score": 1,
+      "location": "Warwick, Warwickshire",
+      "salary_min": 50449.05,
+      "salary_max": 50449.05,
+      "contract_type": null,
+      "posted_at": "2026-12-23T14:47:52Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/6018482421?utm_medium=api&utm_source=8d80829b",
+      "query_origin": "research engineer",
+      "description_excerpt": "At Tata Technologies we make product development dreams a reality by designing, engineering and validating the products of tomorrow for the world's leading manufacturers. Due to our continued growth we are now recruiting for a PED Attribute Engineer to be based at our office in Warwick. Our Engineering Research and Development department (ER&D) is a fast growing function within Tata Technologies L"
+    },
+    {
+      "title": "Quantitative Analyst -In-Business Risk (IBR), AVP - Citi",
+      "company_listed": "Citi",
+      "company_sponsor": "Citi Group",
+      "match_score": 100,
+      "fit_score": 1,
+      "location": "London, UK",
+      "salary_min": 66103.57,
+      "salary_max": 66103.57,
+      "contract_type": null,
+      "posted_at": "2026-12-22T12:45:21Z",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6017099364?se=wMx_ps4C8hGZYdK6z4Ms1g&utm_medium=api&utm_source=8d80829b&v=1F0177DE582C408B4F26FDE3C549A24FDCE7F746",
+      "query_origin": "research engineer",
+      "description_excerpt": "Job Overview Citi's Markets Quantitative Analysis (MQA) division is seeking a Quantitative Analyst, Cross-Asset Markets In-Business Risk at the AVP level to join the London In-Business Risk (IBR) Quantitative Analytics team. The team covers the full chain from pricing models and sensitivities through to FRTB, stress testing and P&L, across all asset classes. In this role, you will independently re"
+    },
+    {
+      "title": "R&D Engineer",
+      "company_listed": "Alexandrite Recruitment",
+      "company_sponsor": "AI Recruitment Technologies Limited",
+      "match_score": 88,
+      "fit_score": 1,
+      "location": "Stowmarket, Suffolk",
+      "salary_min": 35000,
+      "salary_max": 35000,
+      "contract_type": "permanent",
+      "posted_at": "2026-12-23T14:50:33Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/6018499696?utm_medium=api&utm_source=8d80829b",
+      "query_origin": "research engineer",
+      "description_excerpt": "R&D Engineer Location: Stowmarket, Suffolk Employment: Full-time, Permanent Hours: Monday \u2013 Friday, Days Salary: Circa \u00a335,000 (Negotiable) The Role Our client is an established medical equipment manufacturer seeking an experienced Mechanical Engineer to join their Research & Development department. This is a hands-on, workshop-based role, assisting with the development, build, assembly and testin"
     }
   ]
 }
